@@ -605,7 +605,5 @@ Pendências vivas:
   sessão, e o `scanners-commons` não tem nenhum `/reflect` pra comparar
   (verificado 2026-09-12). Conferir com a versão do chat antes de tratar o
   formato como padrão da frota.
-- **(proposta) Levar o `/reflect` pra frota pelo `scanners-commons`** — como o
-  `/auto` (mestra em `tooling/auto.md` + `tooling/sync-auto-skill.sh` para os
-  8 repos). Hoje o skill só existe aqui; sem isso cada scanner terá a sua
+- **(proposta) Levar o `/reflect` pra frota pelo `scanners-commons`**. Hoje o skill só existe aqui; sem isso cada scanner terá a sua
   cópia divergente.
