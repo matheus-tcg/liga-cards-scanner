@@ -21,7 +21,7 @@ bruta ≥ 30% e preço ≥ R$50. Orientação para qualquer sessão Claude Code
 
 > 🗂️ **Nomes:** o repo no GitHub chama-se **`liga-cards-scanner`**
 > (org `matheuscllm-lgtm`); a pasta local no **PC do operador** é
-> **`C:\Users\mathe\liga-pokemon-scanner`**. É o mesmo projeto.
+> **`C:\Users\mathe\tcg\liga-pokemon-scanner`**. É o mesmo projeto.
 
 ## Sobre a Eli
 
@@ -38,7 +38,7 @@ fica aqui — vai em `## Decisões`.
 
 ## 🛰️ Convenções da frota (cross-scanner)
 
-> **Manual completo** (repo público): https://github.com/matheuscllm-lgtm/scanners-commons — erros comuns, referências de preço, chaves, GitHub Actions e modelo de entrega de TODOS os scanners. Cópia-mestra local (PC do operador): `C:\Users\mathe\scanners-commons\`.
+> **Manual completo** (repo público): https://github.com/matheus-tcg/scanners-commons — erros comuns, referências de preço, chaves, GitHub Actions e modelo de entrega de TODOS os scanners. Cópia-mestra local (PC do operador): `C:\Users\mathe\tcg\scanners-commons\`.
 
 Invariantes que valem para TODOS os scanners:
 
@@ -238,7 +238,7 @@ LIGA_OFFERS_SOURCE=csv LIGA_TCG_SOURCE=pokemontcg python src/main.py
 ```
 
 O scanner integrado (repo `integrated-scanner`; pasta local no PC do operador
-`C:\Users\mathe\integrated-scanner`) consome exatamente esse caminho: ele roda
+`C:\Users\mathe\tcg\integrated-scanner`) consome exatamente esse caminho: ele roda
 `src/main.py` com `LIGA_OFFERS_SOURCE=csv` se existir `data/liga_offers.csv`
 real — que é o arquivo que `collect_liga_live.py` gera. Fluxo: coletar ao vivo
 aqui → integrado lê sozinho.
