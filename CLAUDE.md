@@ -532,7 +532,7 @@ item aponta pra ela (fonte única, sem cópia).
   gateway sem BOM** — quebraria toda sessão de nuvem. → § OmniRoute.
 - **`/reflect` grava em `CLAUDE.md` + `scanners-commons`, não em memória, e
   mostra antes de salvar** (2026-09-12, PR #53) — memória não viaja pra sessão
-  de nuvem. → `.claude/skills/reflect/SKILL.md`.
+  de nuvem. → skill `reflect-scanners` no repo privado `claude-skills` (saiu daqui em 30/11/2026).
 
 ## Estado, pendências e histórico
 
